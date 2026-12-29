@@ -12,7 +12,7 @@ I lead teams building AI applications in healthcare. My work spans conversationa
 | --- | --- | --- |
 | Can a team resume a change safely after an interruption? | [AIDLC](https://github.com/Ayush-Khamrui/AIDLC) | Review gates, task history and recovery tests across repositories |
 | Can a user switch models without losing the conversation? | [Chatbot A-Z](https://github.com/Ayush-Khamrui/chatbot-a-z) | A FastAPI service with a Google ADK model gateway and persistent sessions |
-| When can retrieval produce a misleading answer? | [GenFlow](https://github.com/Ayush-Khamrui/GenFlow-AI-Powered-Document-Intelligence) | A local experiment with Chroma, Gemma and missing context |
+| How can I trace an answer back to a message? | [GenFlow](https://github.com/Ayush-Khamrui/GenFlow-AI-Powered-Document-Intelligence) | Hybrid retrieval, graph paths, bounded agent planning and exact quotes through MCP |
 
 ## Experiments and teaching
 
